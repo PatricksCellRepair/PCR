@@ -2,6 +2,8 @@
 *
 !/.gitignore
 !/CNAME
+!/wrangler.jsonc
+!/.assetsignore
 !/index.html
 !/site-build.jpg
 !/site-preview.jpg
