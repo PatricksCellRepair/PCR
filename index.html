@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- #1 -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patrick's Cell Repair</title>
+<!-- #10 -->
+<meta name="description" content="Patrick's Cell Repair is building a new website. Please check back soon.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Patrick's Cell Repair">
+<meta property="og:description" content="Patrick's Cell Repair is building a new website. Please check back soon.">
+<meta property="og:url" content="https://patrickscellrepair.net/">
+<meta property="og:image" content="https://patrickscellrepair.net/site-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- #11 -->
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<style>
+/* #2 */
+:root {
+  color-scheme: dark;
+  --bg: #0E1116;
+  --glow: #17323C;
+  --panel: #171C25;
+  --grade-top: #1C222D;
+  --grade-bottom: #141922;
+  --line: #2A323F;
+  --text: #D9DEE6;
+  --muted: #8A94A4;
+  --accent: #E2A545;
+  --gauge-low: #56B9A6;
+  --gauge-high: #E4576B;
+}
+/* #3 */
+* { box-sizing: border-box; margin: 0; }
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: clamp(16px, 3vw, 32px);
+  background: radial-gradient(120% 90% at 50% 25%, var(--glow), var(--bg)) var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+/* #4 */
+main {
+  width: 100%;
+  max-width: 1040px;
+}
+.hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: 50% 60%;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--bg);
+}
+.panel {
+  position: relative;
+  width: calc(100% - 24px);
+  max-width: 600px;
+  margin: -36px auto 0;
+  padding: clamp(20px, 4vw, 26px) clamp(18px, 4vw, 34px);
+  text-align: center;
+  background: linear-gradient(var(--grade-top), var(--grade-bottom)) var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgb(0 0 0 / 0.5);
+}
+@media (max-width: 600px) {
+  .hero { aspect-ratio: 4 / 3; }
+  .panel { margin-top: -20px; }
+}
+/* #5 */
+svg {
+  display: block;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 10px;
+  color: var(--accent);
+}
+/* #6 */
+h1 {
+  font-size: clamp(1.75rem, 6.5vw, 2.4rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.status {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 7px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.gauge {
+  height: 4px;
+  max-width: 260px;
+  margin: 16px auto 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--gauge-low), var(--accent), var(--gauge-high));
+}
+.note {
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: clamp(1rem, 3.5vw, 1.125rem);
+  line-height: 1.55;
+  text-wrap: balance;
+}
+</style>
+</head>
+<body>
+<main>
+<!-- #9 -->
+<img class="hero" src="site-build.jpg" width="1920" height="1080" alt="Robots and construction machines building a website at night">
+<div class="panel">
+<!-- #7 -->
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="6" y="2" width="12" height="20" rx="2.5"/>
+<path d="M10.5 4.75h3"/>
+<path d="M14.4 9.1a3 3 0 0 0-3.9 3.7l-1.9 1.9a1.1 1.1 0 0 0 1.6 1.6l1.9-1.9a3 3 0 0 0 3.7-3.9l-1.7 1.7-1.4-.2-.2-1.4z"/>
+</svg>
+<!-- #8 -->
+<h1>Patrick's Cell Repair</h1>
+<p class="status">Under construction</p>
+<div class="gauge" aria-hidden="true"></div>
+<p class="note">We're working on our new website. Please check back soon.</p>
+</div>
+</main>
+</body>
+</html>

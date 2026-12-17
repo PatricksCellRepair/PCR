@@ -1,0 +1,19 @@
+# Everything is ignored; each file that ships is named below.
+*
+!/.gitignore
+!/CNAME
+!/index.html
+!/site-build.jpg
+!/site-preview.jpg
+!/favicon.ico
+!/favicon-16.png
+!/favicon-32.png
+!/apple-touch-icon.png
+!/showcase/
+!/showcase/**
+# Never shipped, even inside a re-included folder.
+*.md
+!/README.md
+notes-index.md
+proof/
+.DS_Store
